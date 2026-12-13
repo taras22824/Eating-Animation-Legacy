@@ -16,3 +16,5 @@ This client-side mod adds progressive bite and drink animations for vanilla food
 
 ### 🙏 Credits:
 * Based on the original **Eating Animation** mod by *theoness1* / *Matyrobbrt*.
+
+Co-authored-by: Claude <noreply@anthropic.com>
